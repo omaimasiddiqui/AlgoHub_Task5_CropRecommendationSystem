@@ -1,0 +1,8 @@
+# Environments
+.env
+.venv/
+venv/
+src/venv/
+
+# Python Cache & Byte-compiled files
+__pycache__/
